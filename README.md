@@ -14,6 +14,11 @@ Developer CLIs, applied machine learning, and open-source contributions.
 
 ---
 
+## Recent activity
+
+- I maintain [invesment](https://github.com/suzunn/invesment), including its market data and daily briefs.
+- I am organizing applied machine learning projects across prediction, computer vision, and data analysis.
+
 ## 🧑‍💻 What I do
 
 - **Developer tooling** — small, dependency-free CLIs that turn messy workflows into checks you can run in seconds.
