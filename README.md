@@ -18,6 +18,7 @@ Developer CLIs, applied machine learning, and open-source contributions.
 
 - I maintain [invesment](https://github.com/suzunn/invesment), including its market data and daily briefs.
 - I am organizing applied machine learning projects across prediction, computer vision, and data analysis.
+- I improved documentation for GitHub API, search pagination, and date helpers in [oss-pulse](https://github.com/suzunn/oss-pulse/pull/1).
 
 ## 🧑‍💻 What I do
 
